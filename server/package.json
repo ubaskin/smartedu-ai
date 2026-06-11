@@ -1,0 +1,9 @@
+{
+  "name": "smartedu-ai-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SmartEdu AI backend — live Claude AI for Teacher & Quiz modules",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "express": "^4.19.2", "cors": "^2.8.5" }
+}
